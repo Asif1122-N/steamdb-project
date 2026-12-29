@@ -1,4 +1,4 @@
-# SteamDB — Hybrid Database Management & AI-Powered Reporting
+# SteamDB — Hybrid Database Management & Automated Reporting
 
 An academic game catalogue and library management web application that explores how relational, document and binary data storage can work together, and how AI-assisted reporting can turn application activity into business insights.
 
